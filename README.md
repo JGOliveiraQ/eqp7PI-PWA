@@ -19,7 +19,7 @@ Este repositório faz parte do projeto **Saúde Recife**, desenvolvido pela equi
 
 ## Status
 
-O código da PWA foi consolidado no frontend para manter a aplicação e o Service Worker no mesmo deploy. Este repositório permanece como referência do escopo de PWA do projeto.
+A implementação da PWA está no repositório de frontend, junto com o manifest e o Service Worker. Este repositório permanece como referência do escopo de PWA do projeto.
 
 ## Links
 
